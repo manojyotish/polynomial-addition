@@ -28,7 +28,6 @@ The program compares the powers of corresponding terms in both polynomials. If t
   - 2D Arrays
   - Loops
   - Conditional Statements
-  - Array Traversal
   - Polynomial Operations
 
 ## 📂 Project Structure
